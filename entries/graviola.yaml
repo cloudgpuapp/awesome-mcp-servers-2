@@ -1,0 +1,20 @@
+name: Graviola
+slug: graviola
+url: https://graviola.dev/product
+category: specialised-vertical
+category_label: Specialised / Vertical
+tagline: >
+  Heuv Technologies' hosted MCP server for professional people search,
+  candidate sourcing and available contact data in recruiting and B2B
+  prospecting workflows. Streamable HTTP at
+  `https://mcp.graviola.dev/api/mcp`; OAuth 2.0 or a workspace-issued API
+  key. Free plan $0; Pro is $40 per workspace/month or $348 per
+  workspace/year. Email operations require a connected mailbox and workspace
+  authorization.
+tags:
+- official
+- mutating
+- hosted
+list: mcp-servers
+added: '2026-12-10'
+category_order: 15
